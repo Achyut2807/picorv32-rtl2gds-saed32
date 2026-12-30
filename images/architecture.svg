@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440"><title>PicoRV32   /   native-interface core</title><g font-family="DejaVu Sans, sans-serif"><rect x="0" y="0" width="1000" height="440" rx="5" fill="#f3f7fa"/>
+<text x="28" y="39" fill="#15354d" font-size="24" text-anchor="start">PicoRV32   /   native-interface core</text>
+<rect x="28" y="62" width="218" height="53" rx="5" fill="#284f85"/>
+<text x="137" y="95" fill="white" font-size="17" text-anchor="middle">Instruction fetch</text>
+<text x="257" y="95" fill="#15354d" font-size="19" text-anchor="middle">→</text>
+<rect x="268" y="62" width="218" height="53" rx="5" fill="#284f85"/>
+<text x="377" y="95" fill="white" font-size="17" text-anchor="middle">Decode + control</text>
+<text x="497" y="95" fill="#15354d" font-size="19" text-anchor="middle">→</text>
+<rect x="508" y="62" width="218" height="53" rx="5" fill="#284f85"/>
+<text x="617" y="95" fill="white" font-size="17" text-anchor="middle">Register operands</text>
+<text x="737" y="95" fill="#15354d" font-size="19" text-anchor="middle">→</text>
+<rect x="748" y="62" width="218" height="53" rx="5" fill="#284f85"/>
+<text x="857" y="95" fill="white" font-size="17" text-anchor="middle">ALU or shift</text>
+<text x="28" y="147" fill="#15354d" font-size="15" text-anchor="start">Logical operations in a multicycle core. Branch decisions redirect fetch and results write back to registers.</text>
+<rect x="28" y="188" width="218" height="53" rx="5" fill="#006e67"/>
+<text x="137" y="221" fill="white" font-size="17" text-anchor="middle">Fetch or data</text>
+<text x="257" y="221" fill="#15354d" font-size="19" text-anchor="middle">→</text>
+<rect x="268" y="188" width="218" height="53" rx="5" fill="#006e67"/>
+<text x="377" y="221" fill="white" font-size="17" text-anchor="middle">Address + strobes</text>
+<text x="497" y="221" fill="#15354d" font-size="19" text-anchor="middle">→</text>
+<rect x="508" y="188" width="218" height="53" rx="5" fill="#006e67"/>
+<text x="617" y="221" fill="white" font-size="17" text-anchor="middle">Valid / ready</text>
+<text x="737" y="221" fill="#15354d" font-size="19" text-anchor="middle">→</text>
+<rect x="748" y="188" width="218" height="53" rx="5" fill="#006e67"/>
+<text x="857" y="221" fill="white" font-size="17" text-anchor="middle">External memory</text>
+<text x="28" y="273" fill="#15354d" font-size="15" text-anchor="start">One 32-bit memory port serves instructions, loads and stores. A stalled request waits for ready.</text>
+<rect x="28" y="314" width="218" height="53" rx="5" fill="#006e67"/>
+<text x="137" y="347" fill="white" font-size="17" text-anchor="middle">Store 42</text>
+<text x="257" y="347" fill="#15354d" font-size="19" text-anchor="middle">→</text>
+<rect x="268" y="314" width="218" height="53" rx="5" fill="#006e67"/>
+<text x="377" y="347" fill="white" font-size="17" text-anchor="middle">Reload 42</text>
+<text x="497" y="347" fill="#15354d" font-size="19" text-anchor="middle">→</text>
+<rect x="508" y="314" width="218" height="53" rx="5" fill="#006e67"/>
+<text x="617" y="347" fill="white" font-size="17" text-anchor="middle">Branch if equal</text>
+<text x="737" y="347" fill="#15354d" font-size="19" text-anchor="middle">→</text>
+<rect x="748" y="314" width="218" height="53" rx="5" fill="#006e67"/>
+<text x="857" y="347" fill="white" font-size="17" text-anchor="middle">Store 43</text>
+<text x="28" y="399" fill="#15354d" font-size="15" text-anchor="start">Smoke test signature path. The default build disables compressed instructions, PCPI, multiply, divide and IRQ.</text>
+</g></svg>

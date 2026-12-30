@@ -1,0 +1,6 @@
+stage,setup_ns,hold_ns,source
+DC,-2.79,0.66,timing_setup + timing_hold
+placement,0.77,,timing_post_place
+CTS,0.75,0.00,timing_post_cts + timing_hold_post_cts
+route,0.76,0.00,timing_post_route + timing_hold_post_route
+final,0.76,0.00,timing_final_setup + timing_final_hold

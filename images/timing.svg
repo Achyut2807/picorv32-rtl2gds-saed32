@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 356" width="1000" height="356"><title>Reported timing slack   /   ns</title><g font-family="DejaVu Sans, sans-serif"><rect x="0" y="0" width="1000" height="356" rx="5" fill="#f3f7fa"/>
+<text x="28" y="39" fill="#15354d" font-size="24" text-anchor="start">Reported timing slack   /   ns</text>
+<text x="28" y="73" fill="#15354d" font-size="16" text-anchor="start">Setup bars share one scale. Hold values are shown at report precision. Blank means unavailable.</text>
+<text x="28" y="120" fill="#15354d" font-size="17" text-anchor="start">Synthesis</text>
+<rect x="224.99999999999994" y="102" width="377.00000000000006" height="17" rx="5" fill="#b54b39"/>
+<text x="800" y="118" fill="#15354d" font-size="17" text-anchor="start">-2.79</text>
+<text x="897" y="118" fill="#15354d" font-size="17" text-anchor="start">+0.66</text>
+<text x="28" y="164" fill="#15354d" font-size="17" text-anchor="start">Placement</text>
+<rect x="602" y="146" width="104.04659498207886" height="17" rx="5" fill="#08746e"/>
+<text x="800" y="162" fill="#15354d" font-size="17" text-anchor="start">+0.77</text>
+<text x="897" y="162" fill="#15354d" font-size="17" text-anchor="start"></text>
+<text x="28" y="208" fill="#15354d" font-size="17" text-anchor="start">Clock tree</text>
+<rect x="602" y="190" width="101.34408602150538" height="17" rx="5" fill="#08746e"/>
+<text x="800" y="206" fill="#15354d" font-size="17" text-anchor="start">+0.75</text>
+<text x="897" y="206" fill="#15354d" font-size="17" text-anchor="start">+0.00</text>
+<text x="28" y="252" fill="#15354d" font-size="17" text-anchor="start">Routing</text>
+<rect x="602" y="234" width="102.69534050179212" height="17" rx="5" fill="#08746e"/>
+<text x="800" y="250" fill="#15354d" font-size="17" text-anchor="start">+0.76</text>
+<text x="897" y="250" fill="#15354d" font-size="17" text-anchor="start">+0.00</text>
+<text x="28" y="296" fill="#15354d" font-size="17" text-anchor="start">Final</text>
+<rect x="602" y="278" width="102.69534050179212" height="17" rx="5" fill="#08746e"/>
+<text x="800" y="294" fill="#15354d" font-size="17" text-anchor="start">+0.76</text>
+<text x="897" y="294" fill="#15354d" font-size="17" text-anchor="start">+0.00</text>
+<rect x="602" y="91" width="1" height="222" rx="5" fill="#385472"/>
+<text x="800" y="336" fill="#15354d" font-size="15" text-anchor="start">Setup</text>
+<text x="897" y="336" fill="#15354d" font-size="15" text-anchor="start">Hold</text>
+<text x="602" y="336" fill="#15354d" font-size="14" text-anchor="start">0</text>
+</g></svg>

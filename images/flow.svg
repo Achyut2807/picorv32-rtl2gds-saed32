@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 314" width="1000" height="314"><title>ASIC implementation   /   historical stages</title><g font-family="DejaVu Sans, sans-serif"><rect x="0" y="0" width="1000" height="314" rx="5" fill="#f3f7fa"/>
+<text x="28" y="39" fill="#15354d" font-size="24" text-anchor="start">ASIC implementation   /   historical stages</text>
+<rect x="28" y="62" width="218" height="53" rx="5" fill="#284f85"/>
+<text x="137" y="95" fill="white" font-size="17" text-anchor="middle">RTL + SDC</text>
+<text x="257" y="95" fill="#15354d" font-size="19" text-anchor="middle">→</text>
+<rect x="268" y="62" width="218" height="53" rx="5" fill="#284f85"/>
+<text x="377" y="95" fill="white" font-size="17" text-anchor="middle">DC mapping</text>
+<text x="497" y="95" fill="#15354d" font-size="19" text-anchor="middle">→</text>
+<rect x="508" y="62" width="218" height="53" rx="5" fill="#284f85"/>
+<text x="617" y="95" fill="white" font-size="17" text-anchor="middle">Floorplan</text>
+<text x="737" y="95" fill="#15354d" font-size="19" text-anchor="middle">→</text>
+<rect x="748" y="62" width="218" height="53" rx="5" fill="#284f85"/>
+<text x="857" y="95" fill="white" font-size="17" text-anchor="middle">Power grid</text>
+<text x="28" y="147" fill="#15354d" font-size="16" text-anchor="start">Timing constraints and logical mapping precede physical optimization.</text>
+<rect x="28" y="188" width="218" height="53" rx="5" fill="#006e67"/>
+<text x="137" y="221" fill="white" font-size="17" text-anchor="middle">Placement</text>
+<text x="257" y="221" fill="#15354d" font-size="19" text-anchor="middle">→</text>
+<rect x="268" y="188" width="218" height="53" rx="5" fill="#006e67"/>
+<text x="377" y="221" fill="white" font-size="17" text-anchor="middle">Clock tree</text>
+<text x="497" y="221" fill="#15354d" font-size="19" text-anchor="middle">→</text>
+<rect x="508" y="188" width="218" height="53" rx="5" fill="#006e67"/>
+<text x="617" y="221" fill="white" font-size="17" text-anchor="middle">Route + check</text>
+<text x="737" y="221" fill="#15354d" font-size="19" text-anchor="middle">→</text>
+<rect x="748" y="188" width="218" height="53" rx="5" fill="#006e67"/>
+<text x="857" y="221" fill="white" font-size="17" text-anchor="middle">Layout export</text>
+<text x="28" y="273" fill="#15354d" font-size="16" text-anchor="start">A layout export does not establish independent timing, DRC or LVS signoff.</text>
+</g></svg>
